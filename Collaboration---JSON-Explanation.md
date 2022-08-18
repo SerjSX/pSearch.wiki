@@ -2,16 +2,18 @@ Welcome to the pSearch wiki!
 
 Here I will explain the concept and what each information is in the JSON file sites.json. The program will act according to the information put in the sites.json file. Here are the contents:
 
-`    {`
-        `"id": " ",`
-        `"name": " ",`
-        `"link": " ",`
-        `"slink": " ",`
-        `"skey1": " ",`
-        `"skey2": " ",`
-        `"skey3": " ",`
-        `"type": " "`
-    `}`
+`    {`<br>
+        `"id": " ",`<br>
+        `"name": " ",`<br>
+        `"link": " ",`<br>
+        `"slink": " ",`<br>
+        `"skey1": " ",`<br>
+        `"skey2": " ",`<br>
+        `"skey3": " ",`<br>
+        `"type": " "`<br>
+    `}`<br>
+
+(with spaces accordingly.)
 
 1. "id": here you will input the number of the software according to the previous one.
 2. "name": here you will input the software's name.
