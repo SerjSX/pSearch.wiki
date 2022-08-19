@@ -1,6 +1,6 @@
 Welcome to the pSearch wiki!
 
-Here I will explain the concept and what each information is in the JSON file sites.json. The program will act according to the information put in the sites.json file. Here are the contents:
+Here I will explain the concept and what each information is in the JSON "sites_json" in the Python file. The program will act according to the information put in it. Here are the contents:
 
 `    {`<br>
         `"id": " ",`<br>
