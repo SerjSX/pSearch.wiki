@@ -1,1 +1,1 @@
-Welcome to the pSearch wiki!
+Welcome to the pSearch wiki! Here you will learn how to use the program in an efficient way.
