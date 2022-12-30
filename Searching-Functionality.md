@@ -4,7 +4,7 @@ Searching is possible by typing in the input box. The input box randomly shows a
 # Conditions
 * You can't search nothing! It will present an error.
 * Searching numbers, letters and special characters is allowed.
-* Using special condition is allowed - in:. Direct to its own wiki page for more information.
+* Using special condition is allowed - in:. To know more about it, check here: https://github.com/SerjSX/pSearch/wiki/Searching-Sites#special-conditions
 
 # Operating
 You can operate the search functionality either by clicking the search button, or by clicking Enter from your keyboard.
