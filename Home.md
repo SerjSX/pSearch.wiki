@@ -3,7 +3,7 @@ Welcome to the pSearch wiki! Here you will learn how to use the program in an ef
 pSearch - Piracy Multi-Search Tool
 Programmed by SerjSX to ease finding your favorite software for free.
 
-### Libraries used:<br>
+### Libraries used<br>
     - tkinter and customtkinter: for GUI! Like this box, not possible without Tkinter (customtkinter for modern UI).<br>
     - urllib and BeautifulSoup: for connecting and scraping websites.<br>
     - os: mainly used for grabbing directory for connecting to files like the database.<br>
