@@ -11,7 +11,7 @@ There are 4 primary properties needed to add a site:
 6. key3_id
 7. type_id
 8. hasmainlink
-9. collection_id: optional
+9. plusorspace
 
 # General steps
 ## name, url, searchurl Discussion
@@ -62,14 +62,9 @@ In the first header where we discussed the link, I mentioned that if the link re
 1. 0: the program retrieves the result links from the site with the main site's link, so no need for the program to add the link before the result.
 2. 1: the program retrieves the result links from the site without the main site's link, so the program adds it on its own to make it a valid link.
 
-# Collections
-## Collections Table
-Collections are usually featured or starred sites according to a megathread.
-Here you insert the collections name with the SQLite Browser, use the following command:
-`INSERT INTO Collections (name) VALUES ("name")`<br>
-And run the command.
-
-## collection_id in Websites Table
-If the site is in a specific collection you insert the collections id here. The id can be found from the Collections table.
+# plusorspace
+This accepts the value 0 or 1.
+O means: the search string is separated by +, for example: grand+theft+auto
+1 means: the search string is separated by space %20, for example: grand theft auto
 
 
