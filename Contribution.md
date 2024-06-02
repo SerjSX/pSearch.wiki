@@ -1,8 +1,22 @@
-Websites are stored in a SQLite database file. You can manipulate it via two ways:
+After release 1.6.7 (excluding release 1.6.7), the program is going to use JSON file for storing websites. This is a template in case someone wants to add a site:
+>    {
+>         "hasmainlink": 0 or 1,
+>         "key1": "",
+>         "key2": "",
+>         "key3": "",
+>         "name": "",
+>         "plusorspace": 0 or 1,
+>         "searchurl": "",
+>         "type": "",
+>         "url": ""
+>     }
+
+
+For versions and including 1.6.7, websites are stored in a SQLite database file. You can manipulate it via two ways:
 1. db_adder.py that is in the others folder.
 2. SQLite Browser https://sqlitebrowser.org/
 
-There are 4 primary properties needed to add a site:
+There are 9 properties needed to add:
 1. name: the site's name
 2. url: the site's normal url (this may vary so check its own header below)
 3. searchurl: the url that the program uses to search.
